@@ -71,7 +71,7 @@ Although `~/.bashrc` isn't automatically read by a login shell on its own, most 
 
 ---
 
-## 4. What Do People Actually Put Inside `~/.bashrc`? 
+## What Do People Actually Put Inside `~/.bashrc`? 
 Every time you open a new terminal window or tab, Bash quietly reads `~/.bashrc` from top to bottom and executes whatever commands are inside before giving you your prompt.
 
 *   **Shortcuts (`alias`):** Tired of typing long commands? Add `alias update='sudo apt update && sudo apt upgrade'` so you only have to type `update`.
