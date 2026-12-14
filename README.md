@@ -165,6 +165,7 @@ I keep a flat directory structure for simplicity. Files are named using the `YYY
 * [2026-12-11] **Linux CLI: Working with Large & Compressed Files (less, head, tail, z*)** [LFS101]
 * [2026-12-12] **Linux CLI: Text Processing Powerhouses (sed & awk)** [LFS101]
 * [2026-12-12] **Linux CLI: File Manipulation Utilities & Regular Expressions** [LFS101]
+* [2026-12-13] **Linux CLI: Searching Text & Binaries (grep & strings)** [LFS101]
 * *(More coming soon...)*
 
 ---
