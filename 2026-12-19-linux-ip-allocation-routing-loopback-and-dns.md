@@ -15,9 +15,9 @@ A common misconception is that IP addresses are only for the Internet. In realit
 ### Device Network States
 | Device State | External / Network IP (`enp0s3` / Wi-Fi) | Loopback IP (`lo`) | What Works? |
 | :--- | :--- | :--- | :--- |
-| **1. Connected to Wi-Fi WITH Internet** | **Yes** — Private IP from router (e.g., `192.168.1.10`) + Public IP from ISP | **Yes** (`127.0.0.1`) | Everything: websites, cloud apps, and local LAN devices. |
-| **2. Connected to Wi-Fi/Router WITHOUT Internet** *(e.g., mobile data off on hotspot)* | **Yes** — Private IP from router/hotspot (e.g., `192.168.1.10`) | **Yes** (`127.0.0.1`) | Local network tasks: file sharing over LAN, local SSH, wireless printing, or testing web apps across local devices. |
-| **3. Wi-Fi & Ethernet Completely OFF** *(Airplane mode)* | **No** — Interface is `DOWN`, so its IP disappears | **Yes** (`127.0.0.1`) | Only internal communication on the same PC (like running a local web server at `127.0.0.1:5000`). |
+| **Connected to Wi-Fi WITH Internet** | **Yes** — Private IP from router (e.g., `192.168.1.10`) + Public IP from ISP | **Yes** (`127.0.0.1`) | Everything: websites, cloud apps, and local LAN devices. |
+| **Connected to Wi-Fi/Router WITHOUT Internet** *(e.g., mobile data off on hotspot)* | **Yes** — Private IP from router/hotspot (e.g., `192.168.1.10`) | **Yes** (`127.0.0.1`) | Local network tasks: file sharing over LAN, local SSH, wireless printing, or testing web apps across local devices. |
+| **Wi-Fi & Ethernet Completely OFF** *(Airplane mode)* | **No** — Interface is `DOWN`, so its IP disappears | **Yes** (`127.0.0.1`) | Only internal communication on the same PC (like running a local web server at `127.0.0.1:5000`). |
 
 ### Does Every Device Have a Built-In IP? (MAC Address vs. IP Address)
 *   **IPs are temporary, not built into hardware:** Unlike a **MAC (Media Access Control) address**—which is a permanent, unique hardware identifier burned into your Wi-Fi or Ethernet chip at the factory (e.g., `link/ether 08:00:27:ab:cd:ef`)—an **IP address** is rented temporarily whenever your device joins a network.
