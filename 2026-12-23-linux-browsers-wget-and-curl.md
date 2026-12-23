@@ -1,4 +1,4 @@
-# Linux CLI: Text Browsers (`lynx`, `elinks`, `w3m`) & Web Utilities (`wget`, `curl`) 🌐📥
+# Linux CLI: Text Browsers (`lynx`, `elinks`, `w3m`) & Web Utilities (`wget`, `curl`) 
 
 **Date:** 2026-12-23
 
@@ -166,7 +166,7 @@ $ ls -la | w3m
 
 ---
 
-## Downloading Files from the CLI (`wget`) 📥
+## Downloading Files from the CLI (`wget`) 
 When you need to download files from a script, grab multiple files/directories at once, or work on a server without a browser, **`wget`** is the go-to utility.
 
 **What `wget` Handles Best:**
@@ -208,7 +208,7 @@ $ wget -q [https://example.com/data.csv](https://example.com/data.csv)
 
 ---
 
-## Fetching & Inspecting URLs (`curl`) 🔄
+## Fetching & Inspecting URLs (`curl`) 
 **`curl`** (Client URL) is used to transfer data to or from a server, inspect raw webpage source code, test REST APIs, and check HTTP headers directly from the terminal or scripts.
 
 *   **Read a URL to standard output:** `curl http://www.linuxfoundation.org`
