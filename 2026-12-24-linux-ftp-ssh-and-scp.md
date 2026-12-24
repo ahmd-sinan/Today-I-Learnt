@@ -21,7 +21,7 @@ Today I learned how files are transferred across networks using traditional **FT
 
 *   **History:** Dating back to the **early 1970s**, FTP is one of the oldest network data transfer methods.
 *   **Why FTP Has Fallen Out of Favor:** FTP is **intrinsically insecure**—usernames, passwords, and transferred data are sent in **plaintext (without encryption)**, making them easy to intercept on a network.
-*   **Modern Reality:** Because of these security risks, many major sites such as ![kernal.org](https://www.kernel.org/) have abandoned FTP in favor of **`rsync`** and **`HTTPS`**.
+*   **Modern Reality:** Because of these security risks, many major sites such as [kernal.org](https://www.kernel.org/) have abandoned FTP in favor of **`rsync`** and **`HTTPS`**.
 *   **When FTP Is Still Used:** Only in legacy environments or when security is not a concern (such as **anonymous FTP** for public read-only file archives).
 
 ---
