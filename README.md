@@ -4,7 +4,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://img.shields.io/github/last-commit/ahmd-sinan/Today-I-Learned?style=flat&label=Last%20Learned&color=green" alt="Last Learned" />
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Total%20Learnings-132-blue?style=flat" alt="Total Learnings" />
+  <img src="https://img.shields.io/badge/Total%20Learnings-133-blue?style=flat" alt="Total Learnings" />
 </div>
 <br />
 
@@ -171,8 +171,9 @@ I keep a flat directory structure for simplicity. Files are named using the `YYY
 * [2026-12-19] **Linux Networking: Decoding IPv4 Addresses & Network Classes** [LFS101]
 * [2026-12-19] **Linux Networking: IP Allocation, DHCP, Subnetting, Loopback & Name Resolution** [LFS101]
 * [2026-12-21] **Linux Networking: Config Files, Interfaces, Routing & Diagnostic Tools** [LFS101]
-* [2026-12-23] **Linux CLI: Text Browsers (lynx, elinks, w3m) & Web Utilities (wget, curl)** [LFS101]
+* [2026-12-23] **Linux Networking: Text Browsers (lynx, elinks, w3m) & Web Utilities (wget, curl)** [LFS101]
 * [2026-12-24] **Linux Networking: File Transfers & Remote Access (FTP, SFTP, SSH, SCP)** [LFS101]
+* [2027-01-01] **Linux CLI: Shells (sh, bash, dash, zsh, fish) & The Shebang (#!)** 
 * *(More coming soon...)*
 
 ---
